@@ -24,6 +24,11 @@
 - **web-audit** (dépôt privé) : audit de sécurité d’un site web en ligne de commande, avec un rapport en français lisible par un client non technique.
   `TypeScript` `Node.js`
 
+<p align="center">
+  <a href="https://42leets.vercel.app/calculator"><img src="./42leets.gif" width="720" alt="Démo de 42leets : en partant du niveau 8,5, ajouter ft_transcendence et Inception fait passer le niveau à 11,76."></a><br>
+  <sub>42leets en action : « et si je validais ft_transcendence ? » <a href="https://42leets.vercel.app/calculator">Essaie, sans compte.</a></sub>
+</p>
+
 ## 🎓 Au rayon 42
 
 | Projet | En bref | Technos |
