@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://portfolio-nolhanbilyj.vercel.app"><img src="./ticket.svg" width="480" alt="Ticket de caisse de Nolhan : Cashless, 42leets, PC Doctor, web-audit et six projets de 42. Total : un dev motivé. Satisfait ou débogué."></a>
+  <a href="https://portfolio-nolhanbilyj.vercel.app"><img src="./ticket.svg" width="480" alt="Ticket de caisse de Nolhan : Kashless, 42leets, PC Doctor, web-audit et six projets de 42. Total : un dev motivé. Satisfait ou débogué."></a>
 </p>
 
 <h1 align="center">Salut, moi c’est Nolhan 👋</h1>
@@ -15,7 +15,7 @@
 
 ## 🧾 Le détail du ticket
 
-- **Cashless** (dépôt privé) : paiement sans espèces pour les événements associatifs. Les participants rechargent un solde et paient avec un QR code, les bénévoles encaissent sur leur téléphone, même hors ligne.
+- **Kashless** (dépôt privé) : paiement sans espèces pour les événements associatifs. Les participants rechargent un solde et paient avec un QR code, les bénévoles encaissent sur leur téléphone, même hors ligne.
   `Next.js` `TypeScript` `PostgreSQL`
 - **[42leets](https://42leets.vercel.app)** ([code](https://github.com/Nolhan-B/42leets)) : statistiques, comparaison de profils et simulateur d’XP pour les étudiants de 42.
   `Next.js` `TypeScript` `Redis`
