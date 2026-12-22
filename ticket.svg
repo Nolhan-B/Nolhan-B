@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 622" width="480" height="622" role="img" aria-labelledby="titre desc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title id="titre">Ticket de caisse de Nolhan</title>
+<desc id="desc">Un ticket de caisse qui s'imprime : Cashless, 42leets, PC Doctor, web-audit et six projets de 42. Total : un dev motivé. Satisfait ou débogué.</desc>
+<style>
+.papier{animation:imprime 3.6s steps(26,end) both}
+.tampon{transform-box:fill-box;transform-origin:center;animation:tampon .35s 3.9s cubic-bezier(.2,1.4,.4,1) both}
+.led{animation:led .5s 8 steps(2,jump-none) both}
+@keyframes imprime{from{transform:translateY(-588px)}to{transform:translateY(0)}}
+@keyframes tampon{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:scale(1)}}
+@keyframes led{from{fill:#ffd23f}to{fill:#c8f25a}}
+@media (prefers-reduced-motion:reduce){.papier,.tampon,.led{animation:none}}
+</style>
+<defs><clipPath id="fente"><rect x="0" y="26" width="480" height="622"/></clipPath></defs>
+<rect x="8" y="4" width="464" height="44" fill="#1c1a16" stroke="#7d7668" stroke-width="2"/>
+<rect x="28" y="22" width="424" height="8" fill="#000"/>
+<rect class="led" x="450" y="10" width="10" height="7" fill="#c8f25a"/>
+<g clip-path="url(#fente)"><g transform="translate(0 26)"><g class="papier">
+<path d="M40 0 H440 V574 L427.5 586 L415.0 574 L402.5 586 L390.0 574 L377.5 586 L365.0 574 L352.5 586 L340.0 574 L327.5 586 L315.0 574 L302.5 586 L290.0 574 L277.5 586 L265.0 574 L252.5 586 L240.0 574 L227.5 586 L215.0 574 L202.5 586 L190.0 574 L177.5 586 L165.0 574 L152.5 586 L140.0 574 L127.5 586 L115.0 574 L102.5 586 L90.0 574 L77.5 586 L65.0 574 L52.5 586 L40.0 574 Z" fill="#f4f0e6"/>
+<text x="240" y="66" font-size="46" text-anchor="middle" font-weight="900" fill="#0e0d0b" letter-spacing="4">NOLHAN</text>
+<text x="240" y="92" font-size="14" text-anchor="middle" font-weight="400" fill="#0e0d0b">NB DIGITAL · sites et applis web</text>
+<text x="240" y="113" font-size="14" text-anchor="middle" font-weight="400" fill="#0e0d0b">Territoire de Belfort (90)</text>
+<line x1="64" y1="134" x2="416" y2="134" stroke="#0e0d0b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="64" y="160" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">Caisse n° 42</text>
+<text x="416" y="160" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">Caissier : Nolhan</text>
+<line x1="64" y1="178" x2="416" y2="178" stroke="#0e0d0b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="64" y="206" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">1x Cashless</text>
+<text x="416" y="206" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">payer sa bière en QR</text>
+<text x="64" y="232" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">1x 42leets</text>
+<text x="416" y="232" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">stats pour étudiants</text>
+<text x="64" y="258" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">1x PC Doctor</text>
+<text x="416" y="258" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">ausculte les PC</text>
+<text x="64" y="284" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">1x web-audit</text>
+<text x="416" y="284" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">inspecte les sites</text>
+<text x="64" y="310" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">6x Projets 42</text>
+<text x="416" y="310" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">Rust, Python, PHP…</text>
+<text x="64" y="336" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">1x Norminette</text>
+<text x="416" y="336" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">sans commentaire</text>
+<line x1="64" y1="354" x2="416" y2="354" stroke="#0e0d0b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="64" y="390" font-size="26" text-anchor="start" font-weight="900" fill="#0e0d0b">TOTAL</text>
+<text x="416" y="390" font-size="26" text-anchor="end" font-weight="900" fill="#0e0d0b">1 dev motivé</text>
+<text x="64" y="418" font-size="15" text-anchor="start" font-weight="400" fill="#0e0d0b">Dont bonne humeur</text>
+<text x="416" y="418" font-size="15" text-anchor="end" font-weight="400" fill="#0e0d0b">20 %</text>
+<line x1="64" y1="436" x2="416" y2="436" stroke="#0e0d0b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="240" y="466" font-size="17" text-anchor="middle" font-weight="700" fill="#0e0d0b">SATISFAIT OU DÉBOGUÉ</text>
+<rect x="100" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="104" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="109" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="113" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="119" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="125" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="132" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="136" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="140" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="146" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="152" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="159" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="168" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="173" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="179" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="187" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="192" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="197" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="201" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="208" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="214" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="219" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="228" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="233" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="239" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="246" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="253" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="259" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="263" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="268" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="272" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="277" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="283" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="288" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="294" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="300" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="307" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="313" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="319" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="323" y="484" width="5" height="46" fill="#0e0d0b"/>
+<rect x="331" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="338" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="344" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="349" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="353" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="359" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="364" y="484" width="2" height="46" fill="#0e0d0b"/>
+<rect x="370" y="484" width="3" height="46" fill="#0e0d0b"/>
+<rect x="375" y="484" width="5" height="46" fill="#0e0d0b"/>
+<text x="240" y="548" font-size="13" text-anchor="middle" font-weight="400" fill="#0e0d0b">github.com/Nolhan-B</text>
+<g transform="translate(362 490) rotate(-13)"><g class="tampon"><rect x="-68" y="-25" width="136" height="50" fill="#f4f0e6" fill-opacity=".94" stroke="#c9301f" stroke-width="4"/><text x="0" y="10" font-size="28" font-weight="900" text-anchor="middle" fill="#c9301f" letter-spacing="2">MERCI !</text></g></g>
+</g></g></g>
+</svg>
